@@ -1,10 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001005286-26-000045",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-446202",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-446203",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-069792",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-446200",
 "urn:tag:sec.gov,2008:accession-number=0001831651-26-000121",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-122526",
 "urn:tag:sec.gov,2008:accession-number=0001243429-26-000097",
@@ -4999,7 +4994,12 @@
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-481017",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-481015",
 "urn:tag:sec.gov,2008:accession-number=0001062993-26-006320",
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-045973"
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-045973",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-481021",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-481020",
+"urn:tag:sec.gov,2008:accession-number=0001185185-26-005682",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-054593",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-132642"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5450,7 +5450,8 @@
 "http://www.fda.gov/drugs/first-generic-drug-approvals/2018-first-generic-drug-approvals",
 "http://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-ii-enhanced-accountability-reporting",
 "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
-"http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals"
+"http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
+"http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals"
 ],
 "novel": [
 "Hibsago|10/20/2026",
