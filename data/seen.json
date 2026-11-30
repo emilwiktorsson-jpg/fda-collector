@@ -1,16 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-041898",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-122368",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-049878",
-"urn:tag:sec.gov,2008:accession-number=0000879407-26-000063",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-034767",
-"urn:tag:sec.gov,2008:accession-number=0001625641-26-000191",
-"urn:tag:sec.gov,2008:accession-number=0000103730-26-000079",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-446212",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-122363",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-446207",
-"urn:tag:sec.gov,2008:accession-number=0001794783-26-000075",
 "urn:tag:sec.gov,2008:accession-number=0001005286-26-000045",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-446202",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-446203",
@@ -4999,7 +4988,18 @@
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-124708",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-124707",
 "urn:tag:sec.gov,2008:accession-number=0001140361-26-045970",
-"urn:tag:sec.gov,2008:accession-number=0001418135-26-000069"
+"urn:tag:sec.gov,2008:accession-number=0001418135-26-000069",
+"urn:tag:sec.gov,2008:accession-number=0001599298-26-000097",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-045971",
+"urn:tag:sec.gov,2008:accession-number=0001171843-26-007768",
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-076132",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-132638",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-054591",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-124711",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-481017",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-481015",
+"urn:tag:sec.gov,2008:accession-number=0001062993-26-006320",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-045973"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5448,7 +5448,9 @@
 "http://www.fda.gov/industry/phase-1-investigational-new-drug-ind-navigator/phase-1-ind-guidance-documents",
 "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
 "http://www.fda.gov/drugs/first-generic-drug-approvals/2018-first-generic-drug-approvals",
-"http://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-ii-enhanced-accountability-reporting"
+"http://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-ii-enhanced-accountability-reporting",
+"http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+"http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals"
 ],
 "novel": [
 "Hibsago|10/20/2026",
