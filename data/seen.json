@@ -1,10 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-123080",
-"urn:tag:sec.gov,2008:accession-number=0000092122-26-000071",
-"urn:tag:sec.gov,2008:accession-number=0001579684-26-000056",
-"urn:tag:sec.gov,2008:accession-number=0000750686-26-000074",
-"urn:tag:sec.gov,2008:accession-number=0001000694-26-000021",
 "urn:tag:sec.gov,2008:accession-number=0001062993-26-005760",
 "urn:tag:sec.gov,2008:accession-number=0000932696-26-000076",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-050061",
@@ -4999,7 +4994,12 @@
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-133121",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-483068",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-483076",
-"urn:tag:sec.gov,2008:accession-number=0001185185-26-005702"
+"urn:tag:sec.gov,2008:accession-number=0001185185-26-005702",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-054790",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-125255",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-483088",
+"urn:tag:sec.gov,2008:accession-number=0001482512-26-000092",
+"urn:tag:sec.gov,2008:accession-number=0001654954-26-010265"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5452,7 +5452,13 @@
 "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
 "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
 "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals",
-"http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/tropical-disease-priority-review-voucher-program"
+"http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/tropical-disease-priority-review-voucher-program",
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cohesion-biotec-private-limited-738033-11232026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/conopco-inc-dba-unilever-738945-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/illuminate-labs-inc-692688-03180026"
 ],
 "novel": [
 "Hibsago|10/20/2026",
