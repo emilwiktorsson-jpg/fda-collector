@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-01 13:35 sv)
+# Signalutvärdering (uppdaterad 2026-12-01 13:45 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -46,7 +46,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
-| 12-01 13:35 | AVTX | GODKÄNT | 2 min | – | – | – | väntar på öppning |
+| 12-01 13:35 | AVTX | GODKÄNT | 2 min | – | – | – | väntar på data |
 | 12-01 13:32 | RAPP | GODKÄNT | 3 min | – | – | – | väntar på data |
 | 11-25 23:26 | SCLX | GODKÄNT | 1 min | 0.00 | 0.00 | 40.95 | klar |
 | 11-25 04:42 | PYPD | GODKÄNT | 363 min | 8.70 | 0.91 | -16.91 | klar |
