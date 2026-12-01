@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-123071",
 "urn:tag:sec.gov,2008:accession-number=0001061894-26-000027",
 "urn:tag:sec.gov,2008:accession-number=0000718940-26-000014",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-448624",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-125340",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010277",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010279",
-"urn:tag:sec.gov,2008:accession-number=0002031750-26-000086"
+"urn:tag:sec.gov,2008:accession-number=0002031750-26-000086",
+"urn:tag:sec.gov,2008:accession-number=0001848731-26-000045"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5459,7 +5459,8 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/conopco-inc-dba-unilever-738945-11242026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hunan-bio-essential-tech-co-ltd-737356-11192026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/illuminate-labs-inc-692688-03180026",
-"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii"
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+"http://www.fda.gov/about-fda/oncology-center-excellence/patient-focused-drug-development"
 ],
 "novel": [
 "Hibsago|10/20/2026",
