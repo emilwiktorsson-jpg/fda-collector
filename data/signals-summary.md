@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-01 15:38 sv)
+# Signalutvärdering (uppdaterad 2026-12-01 15:48 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -6,7 +6,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 - Upptäcktsfördröjning: median 263 min, max 1058 min (SEC/FDA-tid -> upptäckt)
 - Redan rört sig före köp: +0.8 % snitt, -0.0 % median, 28/58 positiva
-- 15 min efter köp: -0.1 % snitt, +0.0 % median, 22/61 positiva
+- 15 min efter köp: -0.1 % snitt, +0.0 % median, 23/62 positiva
 - 60 min efter köp: -0.2 % snitt, -0.0 % median, 29/61 positiva
 - Bästa inom 60 min: +1.5 % snitt, +0.6 % median, 46/61 positiva
 - Dagens stängning: -0.8 % snitt, -0.3 % median, 25/60 positiva
