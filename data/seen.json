@@ -1,7 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-450781",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007214",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-450779",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-116595",
 "urn:tag:sec.gov,2008:accession-number=0000922224-26-000050",
@@ -4999,7 +4997,9 @@
 "urn:tag:sec.gov,2008:accession-number=0000946155-26-000127",
 "urn:tag:sec.gov,2008:accession-number=0001477932-26-007363",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010297",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-054918"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-054918",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-054920",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-046489"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5463,7 +5463,9 @@
 "http://www.fda.gov/about-fda/oncology-center-excellence/patient-focused-drug-development",
 "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2",
 "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/fda-scientific-public-workshop-next-generation-sequencing-adventitious-agent-detection-biologics",
-"http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026"
+"http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026",
+"http://www.fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/advancing-pediatric-cell-and-gene-therapy-clinical-trials-scientific-ethical-regulatory-and",
+"http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes"
 ],
 "novel": [
 "Hibsago|10/20/2026",
