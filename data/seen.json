@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007210",
 "urn:tag:sec.gov,2008:accession-number=0000939930-26-000050",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-123587",
 "urn:tag:sec.gov,2008:accession-number=0001511737-26-000076",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010303",
 "urn:tag:sec.gov,2008:accession-number=0002004711-26-000029",
 "urn:tag:sec.gov,2008:accession-number=0001663577-26-000375",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-125878"
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-125878",
+"urn:tag:sec.gov,2008:accession-number=0001848731-26-000047"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5466,7 +5466,8 @@
 "http://www.fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026",
 "http://www.fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/advancing-pediatric-cell-and-gene-therapy-clinical-trials-scientific-ethical-regulatory-and",
 "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes",
-"http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen"
+"http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
+"http://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
 ],
 "novel": [
 "Hibsago|10/20/2026",
