@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-02 05:16 sv)
+# Signalutvärdering (uppdaterad 2026-12-02 06:16 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -9,7 +9,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - 15 min efter köp: -0.1 % snitt, +0.0 % median, 23/62 positiva
 - 60 min efter köp: -0.1 % snitt, +0.0 % median, 30/62 positiva
 - Bästa inom 60 min: +1.6 % snitt, +0.6 % median, 47/62 positiva
-- Dagens stängning: -0.8 % snitt, -0.3 % median, 25/60 positiva
+- Dagens stängning: -0.8 % snitt, -0.1 % median, 27/62 positiva
 - Nästa dags stängning: +1.1 % snitt, +1.0 % median, 30/58 positiva
 
 ## Alla signaler – CRL (4 st)
@@ -46,8 +46,8 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
-| 12-01 13:35 | AVTX | GODKÄNT | 2 min | -0.15 | 1.30 | – | pågår |
-| 12-01 13:32 | RAPP | GODKÄNT | 3 min | -0.04 | 3.59 | – | pågår |
+| 12-01 13:35 | AVTX | GODKÄNT | 2 min | -0.15 | 1.30 | 3.37 | pågår |
+| 12-01 13:32 | RAPP | GODKÄNT | 3 min | -0.04 | 3.59 | 0.48 | pågår |
 | 11-25 23:26 | SCLX | GODKÄNT | 1 min | 0.00 | 0.00 | 40.95 | klar |
 | 11-25 04:42 | PYPD | GODKÄNT | 363 min | 8.70 | 0.91 | -16.91 | klar |
 | 11-24 21:30 | MMED | GODKÄNT | 456 min | 10.49 | 0.69 | 0.34 | klar |
