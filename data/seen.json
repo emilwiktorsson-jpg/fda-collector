@@ -1,15 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007202",
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-005782",
-"urn:tag:sec.gov,2008:accession-number=0001279569-26-001052",
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-005779",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007198",
-"urn:tag:sec.gov,2008:accession-number=0001279495-26-000046",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-450320",
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-005777",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007195",
-"urn:tag:sec.gov,2008:accession-number=0001015820-26-000063",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-116489",
 "urn:tag:sec.gov,2008:accession-number=0001292814-26-005156",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-116488",
@@ -4999,7 +4989,17 @@
 "urn:tag:sec.gov,2008:accession-number=0001628280-26-076837",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-133853",
 "urn:tag:sec.gov,2008:accession-number=0001185185-26-005741",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-485381"
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-485381",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-133856",
+"urn:tag:sec.gov,2008:accession-number=0001437749-26-038685",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126063",
+"urn:tag:sec.gov,2008:accession-number=0001590584-26-000104",
+"urn:tag:sec.gov,2008:accession-number=0001829126-26-013046",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-133860",
+"urn:tag:sec.gov,2008:accession-number=0000314489-26-000079",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055046",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-133868",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126069"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
