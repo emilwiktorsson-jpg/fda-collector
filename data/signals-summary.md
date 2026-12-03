@@ -1,11 +1,11 @@
-# Signalutvärdering (uppdaterad 2026-12-03 12:01 sv)
+# Signalutvärdering (uppdaterad 2026-12-03 12:11 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
-## Alla signaler – GODKÄNT (63 st)
+## Alla signaler – GODKÄNT (64 st)
 
-- Upptäcktsfördröjning: median 263 min, max 1058 min (SEC/FDA-tid -> upptäckt)
-- Redan rört sig före köp: +0.7 % snitt, -0.0 % median, 28/59 positiva
+- Upptäcktsfördröjning: median 260 min, max 1058 min (SEC/FDA-tid -> upptäckt)
+- Redan rört sig före köp: +0.7 % snitt, -0.0 % median, 29/60 positiva
 - 15 min efter köp: -0.2 % snitt, +0.0 % median, 23/63 positiva
 - 60 min efter köp: -0.4 % snitt, -0.0 % median, 30/63 positiva
 - Bästa inom 60 min: +1.6 % snitt, +0.7 % median, 48/63 positiva
@@ -32,10 +32,10 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - Dagens stängning: -17.4 % snitt, -5.3 % median, 1/9 positiva
 - Nästa dags stängning: -19.0 % snitt, -5.3 % median, 3/9 positiva
 
-## Bevakade bolag (watch = 1) – GODKÄNT (11 st)
+## Bevakade bolag (watch = 1) – GODKÄNT (12 st)
 
-- Upptäcktsfördröjning: median 358 min, max 463 min (SEC/FDA-tid -> upptäckt)
-- Redan rört sig före köp: +2.9 % snitt, +0.8 % median, 8/11 positiva
+- Upptäcktsfördröjning: median 328 min, max 463 min (SEC/FDA-tid -> upptäckt)
+- Redan rört sig före köp: +2.7 % snitt, +0.7 % median, 9/12 positiva
 - 15 min efter köp: -0.2 % snitt, +0.1 % median, 8/11 positiva
 - 60 min efter köp: -0.3 % snitt, +0.3 % median, 9/11 positiva
 - Bästa inom 60 min: +1.3 % snitt, +0.5 % median, 10/11 positiva
@@ -46,6 +46,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
+| 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.33 | – | – | pågår |
 | 12-02 14:10 | SLXN | GODKÄNT | 1 min | -1.52 | -17.91 | -5.97 | pågår |
 | 12-01 13:35 | AVTX | GODKÄNT | 2 min | -0.15 | 1.30 | 3.37 | klar |
 | 12-01 13:32 | RAPP | GODKÄNT | 3 min | -0.04 | 3.59 | 0.48 | klar |
@@ -60,4 +61,3 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 | 11-20 19:16 | RNXT | GODKÄNT | 435 min | -1.99 | 2.20 | -1.93 | klar |
 | 11-19 19:52 | TVRD | STOPP | 347 min | -5.94 | -3.16 | -0.42 | klar |
 | 11-19 19:52 | EMMA | GODKÄNT | 1058 min | – | -0.00 | -0.00 | klar |
-| 11-18 19:38 | LTRN | GODKÄNT | 363 min | -8.60 | -3.06 | -3.32 | klar |
