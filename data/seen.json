@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001129928-26-000080",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-009615",
 "urn:tag:sec.gov,2008:accession-number=0001829126-26-012120",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-452789",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0001437749-26-038755",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055191",
 "urn:tag:sec.gov,2008:accession-number=0000950157-26-001310",
-"urn:tag:sec.gov,2008:accession-number=0001326771-26-000195"
+"urn:tag:sec.gov,2008:accession-number=0001326771-26-000195",
+"urn:tag:sec.gov,2008:accession-number=0001683168-26-009270"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5469,7 +5469,9 @@
 "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
 "http://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
 "http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies",
-"http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program"
+"http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
+"http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+"http://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
 ],
 "novel": [
 "Hibsago|10/20/2026",
