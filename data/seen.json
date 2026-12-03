@@ -1,16 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-071911",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-452737",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-452736",
-"urn:tag:sec.gov,2008:accession-number=0000814453-26-000043",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-071910",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-071908",
-"urn:tag:sec.gov,2008:accession-number=0001683168-26-008412",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-050644",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-035718",
-"urn:tag:sec.gov,2008:accession-number=0001404644-26-000064",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-050636",
 "urn:tag:sec.gov,2008:accession-number=0001805526-26-000158",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-452721",
 "urn:tag:sec.gov,2008:accession-number=0001683168-26-008411",
@@ -4999,7 +4988,18 @@
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055233",
 "urn:tag:sec.gov,2008:accession-number=0001140361-26-046813",
 "urn:tag:sec.gov,2008:accession-number=0001292814-26-005454",
-"urn:tag:sec.gov,2008:accession-number=0000933267-26-000090"
+"urn:tag:sec.gov,2008:accession-number=0000933267-26-000090",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055248",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-486925",
+"urn:tag:sec.gov,2008:accession-number=0001418819-26-000055",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-134303",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-134301",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126424",
+"urn:tag:sec.gov,2008:accession-number=0001035092-26-000066",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126429",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055247",
+"urn:tag:sec.gov,2008:accession-number=0001864163-26-000095",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126426"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
