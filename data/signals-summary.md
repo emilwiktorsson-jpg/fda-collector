@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-03 13:02 sv)
+# Signalutvärdering (uppdaterad 2026-12-03 13:13 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -7,8 +7,8 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - Upptäcktsfördröjning: median 260 min, max 1058 min (SEC/FDA-tid -> upptäckt)
 - Redan rört sig före köp: +0.7 % snitt, -0.0 % median, 29/60 positiva
 - 15 min efter köp: -0.2 % snitt, +0.0 % median, 23/64 positiva
-- 60 min efter köp: -0.4 % snitt, -0.0 % median, 30/63 positiva
-- Bästa inom 60 min: +1.6 % snitt, +0.7 % median, 48/63 positiva
+- 60 min efter köp: -0.4 % snitt, -0.0 % median, 30/64 positiva
+- Bästa inom 60 min: +1.5 % snitt, +0.6 % median, 49/64 positiva
 - Dagens stängning: -0.8 % snitt, -0.3 % median, 27/63 positiva
 - Nästa dags stängning: +1.0 % snitt, +0.2 % median, 30/60 positiva
 
@@ -37,8 +37,8 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - Upptäcktsfördröjning: median 328 min, max 463 min (SEC/FDA-tid -> upptäckt)
 - Redan rört sig före köp: +2.7 % snitt, +0.7 % median, 9/12 positiva
 - 15 min efter köp: -0.2 % snitt, +0.1 % median, 8/12 positiva
-- 60 min efter köp: -0.3 % snitt, +0.3 % median, 9/11 positiva
-- Bästa inom 60 min: +1.3 % snitt, +0.5 % median, 10/11 positiva
+- 60 min efter köp: -0.4 % snitt, +0.2 % median, 9/12 positiva
+- Bästa inom 60 min: +1.2 % snitt, +0.4 % median, 11/12 positiva
 - Dagens stängning: -0.8 % snitt, +0.8 % median, 8/11 positiva
 - Nästa dags stängning: -0.1 % snitt, +1.4 % median, 7/11 positiva
 
@@ -47,7 +47,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
 | 12-03 12:57 | BHVN | STOPP | 2 min | – | – | – | väntar på data |
-| 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | – | – | pågår |
+| 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | – | pågår |
 | 12-02 14:10 | SLXN | GODKÄNT | 1 min | -1.52 | -17.91 | -5.97 | pågår |
 | 12-01 13:35 | AVTX | GODKÄNT | 2 min | -0.15 | 1.30 | 3.37 | klar |
 | 12-01 13:32 | RAPP | GODKÄNT | 3 min | -0.04 | 3.59 | 0.48 | klar |
