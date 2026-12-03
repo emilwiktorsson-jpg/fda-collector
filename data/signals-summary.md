@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-03 14:56 sv)
+# Signalutvärdering (uppdaterad 2026-12-03 15:07 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -7,8 +7,8 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - Upptäcktsfördröjning: median 260 min, max 1058 min (SEC/FDA-tid -> upptäckt)
 - Redan rört sig före köp: +0.7 % snitt, +0.0 % median, 30/61 positiva
 - 15 min efter köp: -0.2 % snitt, +0.0 % median, 23/65 positiva
-- 60 min efter köp: -0.4 % snitt, -0.0 % median, 30/64 positiva
-- Bästa inom 60 min: +1.5 % snitt, +0.6 % median, 49/64 positiva
+- 60 min efter köp: -0.4 % snitt, -0.0 % median, 31/65 positiva
+- Bästa inom 60 min: +1.5 % snitt, +0.6 % median, 50/65 positiva
 - Dagens stängning: -0.8 % snitt, -0.3 % median, 27/63 positiva
 - Nästa dags stängning: +1.0 % snitt, +0.2 % median, 30/60 positiva
 
@@ -46,7 +46,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
-| 12-03 13:33 | BBNX | GODKÄNT | 2 min | 1.28 | – | – | pågår |
+| 12-03 13:33 | BBNX | GODKÄNT | 2 min | 1.28 | 0.50 | – | pågår |
 | 12-03 12:57 | BHVN | STOPP | 2 min | -0.69 | 0.06 | – | pågår |
 | 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | – | pågår |
 | 12-02 14:10 | SLXN | GODKÄNT | 1 min | -1.52 | -17.91 | -5.97 | pågår |
