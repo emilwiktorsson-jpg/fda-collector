@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-03 22:24 sv)
+# Signalutvärdering (uppdaterad 2026-12-03 22:34 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -46,6 +46,9 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
+| 12-03 22:31 | CTXR | GODKÄNT | 2 min | – | – | – | väntar på öppning |
+| 12-03 22:31 | CTOR | GODKÄNT | 2 min | – | – | – | väntar på öppning |
+| 12-03 22:31 | HUMA | GODKÄNT | 2 min | – | – | – | väntar på öppning |
 | 12-03 13:33 | BBNX | GODKÄNT | 2 min | 1.28 | 0.50 | – | pågår |
 | 12-03 12:57 | BHVN | STOPP | 2 min | -0.69 | 0.06 | – | pågår |
 | 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | – | pågår |
@@ -58,6 +61,3 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 | 11-24 21:30 | COGT | GODKÄNT | 386 min | 11.61 | 1.61 | 0.09 | klar |
 | 11-23 22:53 | RHHBY | GODKÄNT | 358 min | 0.59 | 1.21 | 2.62 | klar |
 | 11-23 22:53 | CTXR | GODKÄNT | 24 min | -0.36 | 3.38 | 6.15 | klar |
-| 11-23 22:53 | BBIO | GODKÄNT | 4 min | 1.25 | 0.04 | 7.34 | klar |
-| 11-21 01:07 | BCLI | CRL | 127 min | -3.20 | 13.88 | 11.13 | klar |
-| 11-20 19:16 | RNXT | GODKÄNT | 435 min | -1.99 | 2.20 | -1.93 | klar |
