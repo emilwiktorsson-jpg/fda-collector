@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-03 13:23 sv)
+# Signalutvärdering (uppdaterad 2026-12-03 13:34 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -22,11 +22,11 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - Dagens stängning: -8.6 % snitt, +0.8 % median, 2/4 positiva
 - Nästa dags stängning: +4.3 % snitt, +4.3 % median, 2/2 positiva
 
-## Alla signaler – STOPP (9 st)
+## Alla signaler – STOPP (10 st)
 
 - Upptäcktsfördröjning: median 268 min, max 384 min (SEC/FDA-tid -> upptäckt)
-- Redan rört sig före köp: -2.0 % snitt, -0.6 % median, 3/9 positiva
-- 15 min efter köp: -1.2 % snitt, -0.4 % median, 3/9 positiva
+- Redan rört sig före köp: -1.9 % snitt, -0.7 % median, 3/10 positiva
+- 15 min efter köp: -1.1 % snitt, -0.2 % median, 3/10 positiva
 - 60 min efter köp: -4.2 % snitt, -2.0 % median, 3/9 positiva
 - Bästa inom 60 min: +3.4 % snitt, +1.3 % median, 8/9 positiva
 - Dagens stängning: -17.4 % snitt, -5.3 % median, 1/9 positiva
@@ -46,7 +46,8 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
-| 12-03 12:57 | BHVN | STOPP | 2 min | – | – | – | väntar på data |
+| 12-03 13:33 | BBNX | GODKÄNT | 2 min | – | – | – | väntar på öppning |
+| 12-03 12:57 | BHVN | STOPP | 2 min | -0.69 | – | – | pågår |
 | 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | – | pågår |
 | 12-02 14:10 | SLXN | GODKÄNT | 1 min | -1.52 | -17.91 | -5.97 | pågår |
 | 12-01 13:35 | AVTX | GODKÄNT | 2 min | -0.15 | 1.30 | 3.37 | klar |
@@ -60,4 +61,3 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 | 11-23 22:53 | BBIO | GODKÄNT | 4 min | 1.25 | 0.04 | 7.34 | klar |
 | 11-21 01:07 | BCLI | CRL | 127 min | -3.20 | 13.88 | 11.13 | klar |
 | 11-20 19:16 | RNXT | GODKÄNT | 435 min | -1.99 | 2.20 | -1.93 | klar |
-| 11-19 19:52 | TVRD | STOPP | 347 min | -5.94 | -3.16 | -0.42 | klar |
