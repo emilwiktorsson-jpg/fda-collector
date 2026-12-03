@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001760965-26-000082",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-116982",
 "urn:tag:sec.gov,2008:accession-number=0001829126-26-012094",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-123964",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0001178913-26-005466",
 "urn:tag:sec.gov,2008:accession-number=0001331754-26-000238",
 "urn:tag:sec.gov,2008:accession-number=0001840425-26-000030",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-126243"
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126243",
+"urn:tag:sec.gov,2008:accession-number=0001079973-26-001582"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5468,7 +5468,8 @@
 "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes",
 "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
 "http://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
-"http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies"
+"http://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies",
+"http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program"
 ],
 "novel": [
 "Hibsago|10/20/2026",
