@@ -27,6 +27,13 @@ SUMMARY = f"{DATA}/signals-summary.md"
 ENTRY_DELAY_MIN = int(os.environ.get("ENTRY_DELAY_MIN", "2"))
 TRACK_CATS = ("GODKÄNT", "CRL", "STOPP")
 GIVE_UP_DAYS = 8  # Yahoo har minutdata ca 30 dagar bakåt, men vi ger upp tidigare
+FOLLOWUPS = f"{DATA}/followups.csv"
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+# Uppföljning v1, låst 2026-12-04: marknadens reaktion från kursen före nyheten till 15 min efter första köpläge.
+FOLLOW_VERSION = "v1"
+REACT_PCT = 3.0        # +/- så här mycket räknas som tydlig reaktion
+MIN_PRICE = 3.0        # under 3 USD har uppgångar oftast vänt ned
+FOLLOW_MAX_AGE_MIN = 120  # skicka inte uppföljning om 15-minutersläget är äldre än så
 
 UTC = dt.timezone.utc
 ET = zoneinfo.ZoneInfo("America/New_York")
@@ -306,6 +313,118 @@ def write_summary(sig):
         f.write("\n".join(lines) + "\n")
 
 
+# ----------------------------------------------------------------------------- uppföljning 15 min efter köpläget
+FCOLS = ["ts_utc", "key", "ticker", "category", "version", "group", "color", "react_pct", "p_before", "p_entry", "p_15m",
+         "sent"]
+GROUPS = {
+    "bekräftar": ("GRÖN", "marknaden bekräftar", "Aktien har stigit tydligt på beskedet och kostar över 3 USD."),
+    "neutral": ("GUL", "ingen tydlig reaktion", "Kursen har knappt rört sig. Marknaden ser inte beskedet som stort."),
+    "nej": ("RÖD", "marknaden säger nej", "Aktien faller trots godkännandet. Ofta finns något annat i nyheten."),
+    "under3-upp": ("RÖD", "stiger, men kurs under 3 USD", "Sådana uppgångar har hittills oftast vänt ned samma dag."),
+    "under3": ("RÖD", "kurs under 3 USD", "Godkännanden i aktier under 3 USD har hittills oftast slutat minus."),
+    "negativt": ("RÖD", "negativt besked", "Avslag eller stopp. Varning om du äger aktien."),
+}
+
+
+def follow_group(r):
+    """(grupp, reaktion i %) när kurs före nyheten, köpkurs och 15-minuterskurs finns; annars (None, None)."""
+    pb, pe, p15 = fnum(r.get("p_before")), fnum(r.get("p_entry")), fnum(r.get("p_15m"))
+    if not pb or not pe or not p15:
+        return None, None
+    react = (p15 / pb - 1) * 100
+    if r["category"] != "GODKÄNT":
+        return "negativt", react
+    if pe < MIN_PRICE:
+        return ("under3-upp" if react >= REACT_PCT else "under3"), react
+    if react >= REACT_PCT:
+        return "bekräftar", react
+    if react <= -REACT_PCT:
+        return "nej", react
+    return "neutral", react
+
+
+def group_history(sig, group, skip_key):
+    """Hur det gått EFTER 15-minutersläget för tidigare signaler i samma grupp (köp då -> stängning)."""
+    out = []
+    for col, name in (("p_close_d0", "till stängning samma dag"), ("p_close_d1", "till stängning nästa dag")):
+        v = []
+        for k, r in sig.items():
+            if k == skip_key or follow_group(r)[0] != group:
+                continue
+            c, p15 = fnum(r.get(col)), fnum(r.get("p_15m"))
+            if c and p15:
+                v.append((c / p15 - 1) * 100)
+        if v:
+            v.sort()
+            med = v[len(v) // 2] if len(v) % 2 else (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2
+            out.append(f"{name} median {med:+.1f} %, {sum(x > 0 for x in v)} av {len(v)} plus")
+    return "; ".join(out)
+
+
+def notify(title, body, tags="", click=""):
+    print(f"NOTIS {title}: {body[:120]}")
+    if not NTFY_TOPIC:
+        return
+    import requests
+    for a, b in (("Å", "A"), ("Ä", "A"), ("Ö", "O"), ("å", "a"), ("ä", "a"), ("ö", "o"), ("–", "-")):
+        title = title.replace(a, b)
+    h = {"Title": title.encode("ascii", "ignore").decode(), "Priority": "4"}
+    if tags:
+        h["Tags"] = tags
+    if click:
+        h["Click"] = click
+    try:
+        requests.post(f"https://ntfy.sh/{NTFY_TOPIC}", data=body.encode("utf-8"), headers=h, timeout=20)
+    except Exception as ex:  # noqa
+        print(f"FEL ntfy: {ex}", file=sys.stderr)
+
+
+def followups(sig):
+    """Skickar en uppföljning per signal när 15-minuterskursen finns. Allt loggas i followups.csv."""
+    done = set()
+    if os.path.exists(FOLLOWUPS):
+        with open(FOLLOWUPS, encoding="utf-8") as f:
+            done = {r["key"] for r in csv.DictReader(f)}
+    new = []
+    for k, r in sig.items():
+        if k in done:
+            continue
+        group, react = follow_group(r)
+        if group is None:
+            continue
+        te = parse_t(r.get("t_entry_utc"))
+        age = (now_utc() - (te + dt.timedelta(minutes=15))).total_seconds() / 60 if te else 1e9
+        color, head, meaning = GROUPS[group]
+        send = age <= FOLLOW_MAX_AGE_MIN
+        if send:
+            pb, pe, p15 = fnum(r["p_before"]), fnum(r["p_entry"]), fnum(r["p_15m"])
+            cur = "SEK" if is_swedish(r["yahoo"]) else "USD"
+            t15 = te + dt.timedelta(minutes=15)
+            lines = [f"{color} – {head}",
+                     f"{r['ticker']} ({r['category']}): {react:+.1f} % sedan nyheten.", "",
+                     f"Före nyheten: {pb:.2f} {cur}",
+                     f"Första köpläge {te.astimezone(SE):%H:%M} sv: {pe:.2f} {cur}",
+                     f"15 min senare {t15.astimezone(SE):%H:%M} sv: {p15:.2f} {cur}", "",
+                     f"Betyder: {meaning}"]
+            hist = group_history(sig, group, k)
+            if hist:
+                lines += ["", f"Tidigare i samma läge, från nu räknat: {hist}."]
+            lines += ["", "Litet underlag, inget köpråd. Kontrollera kursen själv innan du agerar."]
+            circle = {"GRÖN": "green_circle", "GUL": "yellow_circle", "RÖD": "red_circle"}[color]
+            notify(f"UPPFOLJNING {color}: {r['ticker']} {react:+.1f} %", "\n".join(lines), tags=circle, click=r.get("url", ""))
+        new.append(dict(ts_utc=iso(now_utc()), key=k, ticker=r["ticker"], category=r["category"], version=FOLLOW_VERSION,
+                        group=group, color=color, react_pct=f"{react:.2f}", p_before=r["p_before"], p_entry=r["p_entry"],
+                        p_15m=r["p_15m"], sent=int(send)))
+    if new:
+        first = not os.path.exists(FOLLOWUPS)
+        with open(FOLLOWUPS, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=FCOLS)
+            if first:
+                w.writeheader()
+            w.writerows(new)
+    return sum(n["sent"] for n in new)
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     sig = load_signals()
@@ -322,7 +441,12 @@ def main():
             print(f"FEL mätning {k}: {ex}", file=sys.stderr)
     save_signals(sig)
     write_summary(sig)
-    print(f"pricetrack OK: {added} nya, {n} uppdaterade, {len(sig)} totalt")
+    sent = 0
+    try:
+        sent = followups(sig)
+    except Exception as ex:  # noqa – uppföljningen får inte stoppa mätningen
+        print(f"FEL uppföljning: {ex}", file=sys.stderr)
+    print(f"pricetrack OK: {added} nya, {n} uppdaterade, {len(sig)} totalt, {sent} uppföljningar")
 
 
 if __name__ == "__main__":
