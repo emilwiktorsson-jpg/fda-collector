@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-04 05:31 sv)
+# Signalutvärdering (uppdaterad 2026-12-04 06:31 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
@@ -9,8 +9,8 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - 15 min efter köp: -0.2 % snitt, +0.0 % median, 23/65 positiva
 - 60 min efter köp: -0.4 % snitt, -0.0 % median, 31/65 positiva
 - Bästa inom 60 min: +1.5 % snitt, +0.6 % median, 50/65 positiva
-- Dagens stängning: -0.8 % snitt, -0.3 % median, 27/63 positiva
-- Nästa dags stängning: +1.0 % snitt, +0.2 % median, 30/60 positiva
+- Dagens stängning: -0.8 % snitt, -0.3 % median, 28/65 positiva
+- Nästa dags stängning: +1.0 % snitt, +0.8 % median, 31/61 positiva
 
 ## Alla signaler – CRL (4 st)
 
@@ -29,7 +29,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - 15 min efter köp: -1.1 % snitt, -0.2 % median, 3/10 positiva
 - 60 min efter köp: -3.7 % snitt, -1.5 % median, 4/10 positiva
 - Bästa inom 60 min: +3.1 % snitt, +1.3 % median, 9/10 positiva
-- Dagens stängning: -17.4 % snitt, -5.3 % median, 1/9 positiva
+- Dagens stängning: -16.5 % snitt, -7.0 % median, 1/10 positiva
 - Nästa dags stängning: -19.0 % snitt, -5.3 % median, 3/9 positiva
 
 ## Bevakade bolag (watch = 1) – GODKÄNT (12 st)
@@ -39,7 +39,7 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 - 15 min efter köp: -0.2 % snitt, +0.1 % median, 8/12 positiva
 - 60 min efter köp: -0.4 % snitt, +0.2 % median, 9/12 positiva
 - Bästa inom 60 min: +1.2 % snitt, +0.4 % median, 11/12 positiva
-- Dagens stängning: -0.8 % snitt, +0.8 % median, 8/11 positiva
+- Dagens stängning: -1.0 % snitt, +0.5 % median, 8/12 positiva
 - Nästa dags stängning: -0.1 % snitt, +1.4 % median, 7/11 positiva
 
 ## Senaste 15
@@ -49,10 +49,10 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 | 12-03 22:31 | CTXR | GODKÄNT | 2 min | – | – | – | väntar på öppning |
 | 12-03 22:31 | CTOR | GODKÄNT | 2 min | – | – | – | väntar på öppning |
 | 12-03 22:31 | HUMA | GODKÄNT | 2 min | – | – | – | väntar på öppning |
-| 12-03 13:33 | BBNX | GODKÄNT | 2 min | 1.28 | 0.50 | – | pågår |
-| 12-03 12:57 | BHVN | STOPP | 2 min | -0.69 | 0.06 | – | pågår |
-| 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | – | pågår |
-| 12-02 14:10 | SLXN | GODKÄNT | 1 min | -1.52 | -17.91 | -5.97 | pågår |
+| 12-03 13:33 | BBNX | GODKÄNT | 2 min | 1.28 | 0.50 | 7.09 | pågår |
+| 12-03 12:57 | BHVN | STOPP | 2 min | -0.69 | 0.06 | -8.78 | pågår |
+| 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | -2.85 | pågår |
+| 12-02 14:10 | SLXN | GODKÄNT | 1 min | -1.52 | -17.91 | -5.97 | klar |
 | 12-01 13:35 | AVTX | GODKÄNT | 2 min | -0.15 | 1.30 | 3.37 | klar |
 | 12-01 13:32 | RAPP | GODKÄNT | 3 min | -0.04 | 3.59 | 0.48 | klar |
 | 11-25 23:26 | SCLX | GODKÄNT | 1 min | 0.00 | 0.00 | 40.95 | klar |
