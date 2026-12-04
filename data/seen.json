@@ -1,8 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001569187-26-000176",
-"urn:tag:sec.gov,2008:accession-number=0002029118-26-000127",
-"urn:tag:sec.gov,2008:accession-number=0001704720-26-000180",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-124508",
 "urn:tag:sec.gov,2008:accession-number=0001140361-26-042792",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-453641",
@@ -4999,7 +4996,10 @@
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055340",
 "urn:tag:sec.gov,2008:accession-number=0001053507-26-000175",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-487749",
-"urn:tag:sec.gov,2008:accession-number=0001683168-26-009294"
+"urn:tag:sec.gov,2008:accession-number=0001683168-26-009294",
+"urn:tag:sec.gov,2008:accession-number=0001824502-26-000092",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-487753",
+"urn:tag:sec.gov,2008:accession-number=0001654954-26-010359"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5476,7 +5476,9 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-limited-701671-02242025",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
-"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp"
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
+"http://www.fda.gov/drugs/prescribe-confidence/their-own-words-health-care-providers",
+"http://www.fda.gov/drugs/cder-foia-electronic-reading-room/frequently-requested-or-proactively-posted-drug-specific-and-other-records"
 ],
 "novel": [
 "Hibsago|10/20/2026",
