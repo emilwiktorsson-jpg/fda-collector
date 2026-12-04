@@ -1,9 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001756607-26-000013",
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-005845",
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-042813",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007279",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-050756",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-117590",
 "urn:tag:sec.gov,2008:accession-number=0001477932-26-006784",
@@ -4999,7 +4995,11 @@
 "urn:tag:sec.gov,2008:accession-number=0001114700-26-000091",
 "urn:tag:sec.gov,2008:accession-number=0001104657-26-000056",
 "urn:tag:sec.gov,2008:accession-number=0001628280-26-077338",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-126676"
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126676",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055344",
+"urn:tag:sec.gov,2008:accession-number=0001178913-26-005512",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-134615",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126678"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5478,7 +5478,8 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
 "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
 "http://www.fda.gov/drugs/prescribe-confidence/their-own-words-health-care-providers",
-"http://www.fda.gov/drugs/cder-foia-electronic-reading-room/frequently-requested-or-proactively-posted-drug-specific-and-other-records"
+"http://www.fda.gov/drugs/cder-foia-electronic-reading-room/frequently-requested-or-proactively-posted-drug-specific-and-other-records",
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports"
 ],
 "novel": [
 "Hibsago|10/20/2026",
