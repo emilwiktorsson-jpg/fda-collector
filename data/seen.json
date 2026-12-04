@@ -1,17 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-454342",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-454337",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-454333",
-"urn:tag:sec.gov,2008:accession-number=0001292814-26-005209",
-"urn:tag:sec.gov,2008:accession-number=0001654954-26-009638",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-454328",
-"urn:tag:sec.gov,2008:accession-number=0000950103-26-017186",
-"urn:tag:sec.gov,2008:accession-number=0001292814-26-005207",
-"urn:tag:sec.gov,2008:accession-number=0001858985-26-000025",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007300",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007299",
-"urn:tag:sec.gov,2008:accession-number=0001654954-26-009636",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-454314",
 "urn:tag:sec.gov,2008:accession-number=0001292814-26-005205",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-124720",
@@ -4999,7 +4987,19 @@
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-134850",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055452",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055451",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-126953"
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-126953",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-488546",
+"urn:tag:sec.gov,2008:accession-number=0001829126-26-013163",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-488538",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-488537",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-488536",
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-077511",
+"urn:tag:sec.gov,2008:accession-number=0001581760-26-000200",
+"urn:tag:sec.gov,2008:accession-number=0000932782-26-000033",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-047062",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-047065",
+"urn:tag:sec.gov,2008:accession-number=0002001557-26-000211",
+"urn:tag:sec.gov,2008:accession-number=0000950103-26-018875"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
