@@ -1,12 +1,12 @@
-# Signalutvärdering (uppdaterad 2026-12-04 09:48 sv)
+# Signalutvärdering (uppdaterad 2026-12-04 10:48 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
-## Alla signaler – GODKÄNT (65 st)
+## Alla signaler – GODKÄNT (66 st)
 
-- Upptäcktsfördröjning: median 260 min, max 1058 min (SEC/FDA-tid -> upptäckt)
-- Redan rört sig före köp: +0.7 % snitt, +0.0 % median, 30/61 positiva
-- 15 min efter köp: -0.2 % snitt, +0.0 % median, 23/65 positiva
+- Upptäcktsfördröjning: median 256 min, max 1058 min (SEC/FDA-tid -> upptäckt)
+- Redan rört sig före köp: +0.5 % snitt, -0.0 % median, 30/62 positiva
+- 15 min efter köp: -0.2 % snitt, +0.0 % median, 23/66 positiva
 - 60 min efter köp: -0.4 % snitt, -0.0 % median, 31/65 positiva
 - Bästa inom 60 min: +1.5 % snitt, +0.6 % median, 50/65 positiva
 - Dagens stängning: -0.8 % snitt, -0.3 % median, 28/65 positiva
@@ -46,9 +46,9 @@ Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanz
 
 | upptäckt (sv) | ticker | kat | fördröjn. | redan rört | +60 min | stängn. | status |
 |---|---|---|---|---|---|---|---|
-| 12-03 22:31 | CTXR | GODKÄNT | 2 min | – | – | – | väntar på öppning |
-| 12-03 22:31 | CTOR | GODKÄNT | 2 min | – | – | – | väntar på öppning |
-| 12-03 22:31 | HUMA | GODKÄNT | 2 min | – | – | – | väntar på öppning |
+| 12-03 22:31 | CTXR | GODKÄNT | 2 min | – | – | – | väntar på data |
+| 12-03 22:31 | CTOR | GODKÄNT | 2 min | -15.12 | – | – | pågår |
+| 12-03 22:31 | HUMA | GODKÄNT | 2 min | – | – | – | väntar på data |
 | 12-03 13:33 | BBNX | GODKÄNT | 2 min | 1.28 | 0.50 | 7.09 | pågår |
 | 12-03 12:57 | BHVN | STOPP | 2 min | -0.69 | 0.06 | -8.78 | pågår |
 | 12-03 12:06 | NVO | GODKÄNT | 6 min | 0.26 | -1.26 | -2.85 | pågår |
