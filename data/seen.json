@@ -1,8 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-072272",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-035915",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-072262",
 "urn:tag:sec.gov,2008:accession-number=0001628280-26-072263",
 "urn:tag:sec.gov,2008:accession-number=0000040987-26-000043",
 "urn:tag:sec.gov,2008:accession-number=0000731766-26-000274",
@@ -4999,7 +4996,10 @@
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-126630",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-134537",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-487665",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-487662"
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-487662",
+"urn:tag:sec.gov,2008:accession-number=0000950103-26-018842",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-487668",
+"urn:tag:sec.gov,2008:accession-number=0001477932-26-007400"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
