@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-117544",
 "urn:tag:sec.gov,2008:accession-number=0001047716-26-000110",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-117527",
 "urn:tag:sec.gov,2008:accession-number=0001171843-26-007272",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0001888524-26-022407",
 "urn:tag:sec.gov,2008:accession-number=0000929638-26-004568",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010364",
-"urn:tag:sec.gov,2008:accession-number=0000823277-26-000042"
+"urn:tag:sec.gov,2008:accession-number=0000823277-26-000042",
+"urn:tag:sec.gov,2008:accession-number=0001654954-26-010366"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5479,7 +5479,8 @@
 "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
 "http://www.fda.gov/drugs/prescribe-confidence/their-own-words-health-care-providers",
 "http://www.fda.gov/drugs/cder-foia-electronic-reading-room/frequently-requested-or-proactively-posted-drug-specific-and-other-records",
-"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports"
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
+"http://www.fda.gov/training-and-continuing-education/cderlearn"
 ],
 "novel": [
 "Hibsago|10/20/2026",
