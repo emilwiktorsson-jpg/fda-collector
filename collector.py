@@ -331,8 +331,10 @@ def market_status(now=None):
     return f"STÄNGD. Nästa: förhandel {nd} 10:00 sv (Nordnet), 11:00 (Avanza)"
 
 
-def quote_line(ticker):
-    """Kurs, rörelse (inkl. för-/efterhandel) och börsvärde från Yahoo. Tom sträng om något fallerar."""
+def quote(ticker):
+    """Kurs, rörelse (inkl. för-/efterhandel) och börsvärde från Yahoo.
+    Returnerar dict(line, price, chg_pct, mcap); tomma värden om något fallerar."""
+    out = dict(line="", price=None, chg_pct=None, mcap=None)
     try:
         import yfinance as yf
         t = yf.Ticker(ticker)
@@ -341,6 +343,7 @@ def quote_line(ticker):
         prev = float(fi.previous_close) if fi.previous_close else None
         mcap = float(fi.market_cap) if fi.market_cap else None
         cur = fi.currency or "USD"
+        out.update(price=last, mcap=mcap, chg_pct=(last / prev - 1) * 100 if prev else None)
         parts = [f"Kurs {last:.2f} {cur}"]
         if prev:
             parts.append(f"{(last / prev - 1) * 100:+.1f} % vs föregående stängning")
@@ -350,14 +353,144 @@ def quote_line(ticker):
                 ext = float(h.Close.dropna().iloc[-1])
                 if abs(ext / last - 1) > 0.002:
                     parts.append(f"för-/efterhandel {ext:.2f} ({(ext / last - 1) * 100:+.1f} %)")
+                    out["price"] = ext
+                    if prev:
+                        out["chg_pct"] = (ext / prev - 1) * 100
         except Exception:  # noqa
             pass
         if mcap:
             parts.append(f"börsvärde {mcap / 1e9:.2f} mdr {cur}" if mcap >= 1e9 else f"börsvärde {mcap / 1e6:.0f} M{cur}")
-        return ", ".join(parts)
+        out["line"] = ", ".join(parts)
     except Exception as ex:  # noqa
         log_error(f"quote {ticker}: {ex}")
+    return out
+
+
+# ----------------------------------------------------------------------------- bedömning (grön/gul/röd)
+# Regler v1, låsta 2026-12-03. Ändra inte för att förbättra utfallet i efterhand; gör i så fall en v2 och
+# utvärdera den på nya signaler. Färgen är en sortering efter hur liknande signaler gått, inget köpråd.
+RATING_VERSION = "v1"
+SMALL_CAP_USD = 5e9      # under detta är ett FDA-besked ofta stort för bolaget
+MIN_PRICE = 3.0          # under 3 USD har godkännanden oftast slutat minus
+FRESH_MIN = 30           # nyheten ska vara högst så här gammal för grönt
+STALE_MIN = 240          # äldre än så: kursen har redan rört sig klart
+DROP_PCT = -3.0          # marknaden säger nej
+EARNINGS = re.compile(r"Item\s+2\.02|Results of Operations and Financial Condition", re.I)
+OFFERING = re.compile(r"Item\s+3\.02|Unregistered Sales of Equity|underwritten (public )?offering|registered direct offering|"
+                      r"private placement|securities purchase agreement|underwriting agreement", re.I)
+
+
+def rate(h, q, age_min):
+    """(färg, [skäl]) för en träff. q = quote(); age_min = minuter sedan publicering eller None."""
+    cat = h["category"]
+    if cat == "CRL":
+        return "RÖD", ["avslag (CRL) – har i snitt gett kraftigt fall samma dag"]
+    if cat == "STOPP":
+        return "RÖD", ["stopp/säkerhetsvarning – har i snitt gett kraftigt fall samma dag"]
+    if cat != "GODKÄNT":
+        return "GUL", ["information, inget beslut"]
+    price, chg, mcap = q.get("price"), q.get("chg_pct"), q.get("mcap")
+    red, yel, ok = [], [], []
+    if price is not None and price < MIN_PRICE:
+        red.append(f"kurs under {MIN_PRICE:.0f} USD")
+    if chg is not None and chg <= DROP_PCT:
+        red.append(f"aktien {chg:+.1f} % i dag – marknaden reagerar negativt")
+    if h.get("offering"):
+        red.append("emission/kapitalanskaffning nämns i samma anmälan")
+    if age_min is not None and age_min > STALE_MIN:
+        red.append(f"nyheten är {age_min // 60} h gammal")
+    if mcap is None:
+        yel.append("börsvärde okänt")
+    elif mcap >= SMALL_CAP_USD:
+        yel.append(f"stort bolag ({mcap / 1e9:.0f} mdr USD) – ett enskilt besked flyttar sällan kursen")
+    else:
+        ok.append(f"mindre bolag ({mcap / 1e9:.1f} mdr USD)")
+    if age_min is None:
+        yel.append("publiceringstid okänd")
+    elif age_min > FRESH_MIN:
+        if age_min <= STALE_MIN:
+            yel.append(f"nyheten är {age_min} min gammal")
+    else:
+        ok.append(f"färsk ({age_min} min)")
+    if h.get("earnings"):
+        yel.append("står i en kvartalsrapport, inte en egen nyhet")
+    if price is None:
+        yel.append("kurs saknas")
+    if chg is not None and chg >= 3:
+        ok.append(f"aktien {chg:+.1f} % i dag")
+    if red:
+        return "RÖD", red
+    if yel:
+        return "GUL", yel + ok
+    return "GRÖN", ok
+
+
+def history_line(h, q, age_min):
+    """Hur liknande signaler gått hittills enligt data/signals.csv (pricetrack.py). Tom sträng om underlag saknas."""
+    p = f"{DATA}/signals.csv"
+    if not os.path.exists(p):
         return ""
+    def fnum(x):
+        try:
+            return float(x)
+        except (TypeError, ValueError):
+            return None
+    cat = h["category"]
+    label = cat
+    rows = []
+    with open(p, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r.get("category") != cat:
+                continue
+            if cat == "GODKÄNT":
+                pe, lag = fnum(r.get("p_entry")), fnum(r.get("lag_min"))
+                price = q.get("price")
+                if price is not None and pe is not None and (pe < MIN_PRICE) != (price < MIN_PRICE):
+                    continue
+                if age_min is not None and lag is not None and (lag <= FRESH_MIN) != (age_min <= FRESH_MIN):
+                    continue
+            rows.append(r)
+    if cat == "GODKÄNT":
+        bits = []
+        if q.get("price") is not None:
+            bits.append(f"kurs {'under' if q['price'] < MIN_PRICE else 'över'} {MIN_PRICE:.0f} USD")
+        if age_min is not None:
+            bits.append(f"upptäckt {'inom' if age_min <= FRESH_MIN else 'efter'} {FRESH_MIN} min")
+        if bits:
+            label += ", " + ", ".join(bits)
+    out = []
+    for col, name in (("ret_close_d0_pct", "samma dag"), ("ret_close_d1_pct", "nästa dag")):
+        v = [x for x in (fnum(r.get(col)) for r in rows) if x is not None]
+        if v:
+            v.sort()
+            med = v[len(v) // 2] if len(v) % 2 else (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2
+            out.append(f"{name} median {med:+.1f} %, {sum(x > 0 for x in v)} av {len(v)} plus")
+    if not out:
+        return ""
+    return f"Liknande hittills ({label}): " + "; ".join(out) + ". Litet underlag, inget köpråd."
+
+
+def log_rating(h, q, age_min, color, reasons):
+    """Sparar bedömningen så att färgerna kan utvärderas mot utfallet (nyckel som i signals.csv)."""
+    p = f"{DATA}/ratings.csv"
+    cols = ["ts_utc", "key", "ticker", "category", "watch", "source", "version", "color", "reasons", "price", "chg_pct",
+            "mcap", "age_min", "earnings", "offering"]
+    t_news = h["t"] or now_utc()
+    new = not os.path.exists(p)
+    with open(p, "a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols)
+        if new:
+            w.writeheader()
+        for tk in [x for x in h["ticker"].split("/") if x][:3]:
+            w.writerow(dict(ts_utc=now_utc().isoformat(timespec="seconds"),
+                            key=f"{tk.strip().upper()}|{h['category']}|{t_news.astimezone(ET).date()}", ticker=tk,
+                            category=h["category"], watch=int(h["watch"]), source=h["source"], version=RATING_VERSION,
+                            color=color, reasons="; ".join(reasons),
+                            price="" if q.get("price") is None else f"{q['price']:.4f}",
+                            chg_pct="" if q.get("chg_pct") is None else f"{q['chg_pct']:.2f}",
+                            mcap="" if q.get("mcap") is None else f"{q['mcap']:.0f}",
+                            age_min="" if age_min is None else age_min,
+                            earnings=int(bool(h.get("earnings"))), offering=int(bool(h.get("offering")))))
 
 
 def pdufa_context(ticker, drug_hint=""):
@@ -463,7 +596,8 @@ def sec_feed(st, tick, wl, stats, form="8-K", only_watch=False):
             continue  # OTC-listat och inte bevakat: går sällan att handla via Avanza/Nordnet
         stats["sec_hits"] = stats.get("sec_hits", 0) + 1
         hits.append(dict(source=f"SEC {form}", ticker=ticker, company=company, category=cat, watch=watch,
-                         title=e.get("title", ""), url=e.link, t=accepted, snippet=snip))
+                         title=e.get("title", ""), url=e.link, t=accepted, snippet=snip,
+                         earnings=bool(EARNINGS.search(text)), offering=bool(OFFERING.search(text))))
         time.sleep(0.15)
     return hits
 
@@ -607,20 +741,29 @@ def run_once():
         urgent = h["category"] in ("GODKÄNT", "CRL") or h["watch"]
         if h["category"] == "ÖVRIGT" and (not h["watch"] or h["ticker"].split("/")[0] in wl["cal_only"]):
             continue  # vardagsbrus (BLA/NDA-omnämnanden) notifieras bara för bolag i watchlist.csv
-        title = f"{'BEVAKAD ' if h['watch'] else ''}{h['category']}: {h['ticker']}"
         t0 = h["ticker"].split("/")[0]
-        lines = [f"{h['company'] or h['title']} – {h['category']}", f"{h['source']} {fmt_times(h['t'])}",
+        age_min = int((now_utc() - h["t"]).total_seconds() // 60) if h["t"] else None
+        q = quote(t0)
+        color, reasons = rate(h, q, age_min)
+        try:
+            log_rating(h, q, age_min, color, reasons)
+        except Exception as ex:  # noqa
+            log_error(f"ratings: {ex}")
+        title = f"{color} {'BEVAKAD ' if h['watch'] else ''}{h['category']}: {h['ticker']}"
+        lines = [f"{color}: " + "; ".join(reasons), "",
+                 f"{h['company'] or h['title']} – {h['category']}",
+                 f"Publicerad: {h['source']} {fmt_times(h['t'])}",
+                 f"Upptäckt: {now_utc().astimezone(SE):%H:%M} sv" + (f", {age_min} min efter publicering" if age_min is not None else ""),
                  f"Marknad: {market_status()}"]
-        if h["t"]:
-            age_min = int((now_utc() - h["t"]).total_seconds() // 60)
-            lines.append(f"Ålder: {age_min} min sedan publicering" + (" – SENT, kursen kan redan ha rört sig" if age_min > 60 else ""))
-        q = quote_line(t0)
-        if q:
-            lines.append(q)
+        if q["line"]:
+            lines.append(q["line"])
         lines.append(pdufa_context(t0))
+        hist = history_line(h, q, age_min)
+        if hist:
+            lines += ["", hist]
         body = "\n".join(lines) + f"\n\n{h['snippet'][:400]}\n\nKontrollera själv i källan innan du agerar."
-        notify(title, body, priority=5 if urgent else 3,
-               tags="rotating_light" if h["category"] in ("GODKÄNT", "CRL") else "pill", click=h["url"])
+        circle = {"GRÖN": "green_circle", "GUL": "yellow_circle", "RÖD": "red_circle"}[color]
+        notify(title, body, priority=5 if urgent else 3, tags=circle, click=h["url"])
         stats["notices"] = stats.get("notices", 0) + 1
 
     if first_run:
