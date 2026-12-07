@@ -1,0 +1,68 @@
+name: hansa
+
+# Tät bevakning av Hansa Biopharma inför FDA-beskedet (PDUFA 2026-12-19). Fristående från collect.yml.
+# Stäng av: Actions → hansa → "Disable workflow". Slutar starta om sig själv efter STOP_AFTER.
+
+on:
+  schedule:
+    # Säkerhetsnät: startar om kedjan om den brutits. Själva bevakningen sker i slingan nedan.
+    - cron: "47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: hansa
+  cancel-in-progress: false
+
+env:
+  STOP_AFTER: "2027-01-15"
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Slutdatum
+        id: gate
+        run: |
+          if [ "$(date -u +%F)" \> "$STOP_AFTER" ]; then echo "run=no" >> "$GITHUB_OUTPUT"; else echo "run=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'yes'
+        with:
+          python-version: "3.12"
+      - run: pip install requests feedparser
+        if: steps.gate.outputs.run == 'yes'
+      - name: Bevaka i slinga
+        if: steps.gate.outputs.run == 'yes'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ROUND_MINUTES: "320"   # jobbgränsen hos GitHub är 360 min
+          POLL: "60"             # sekunder mellan kontroller, dygnet runt
+          NEWS_EVERY: "5"        # Google Nyheter vart femte varv
+        run: |
+          git config user.name "hansa-watch"
+          git config user.email "actions@users.noreply.github.com"
+          END=$(( $(date +%s) + ROUND_MINUTES * 60 ))
+          N=0
+          while [ "$(date +%s)" -lt "$END" ]; do
+            N=$((N + 1))
+            PASS=$N timeout 120 python hansa_watch.py || echo "hansa_watch.py misslyckades (varv $N)"
+            if [ -n "$(git status --porcelain data/hansa-seen.json)" ]; then
+              git add data/hansa-seen.json
+              [ -f data/hansa-errors.log ] && git add data/hansa-errors.log
+              git commit -q -m "hansa $(date -u +%Y-%m-%dT%H:%MZ)"
+              git pull -q --rebase --autostash origin main || git rebase --abort || true
+              git push -q || echo "push misslyckades, försöker igen nästa gång"
+            fi
+            sleep "$POLL"
+          done
+      - name: Starta nästa omgång
+        if: always() && steps.gate.outputs.run == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hansa.yml --repo "$GITHUB_REPOSITORY" --ref main
