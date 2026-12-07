@@ -1,4 +1,4 @@
-# Signalutvärdering (uppdaterad 2026-12-07 14:45 sv)
+# Signalutvärdering (uppdaterad 2026-12-07 14:55 sv)
 
 Köp antas 2 min efter att fda-collector upptäckt signalen, tidigast när Avanza/Nordnet har öppet. Avgifter och spread är inte medräknade. Inga order läggs.
 
