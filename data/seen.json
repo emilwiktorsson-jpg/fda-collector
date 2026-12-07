@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-455456",
 "urn:tag:sec.gov,2008:accession-number=0001829126-26-012200",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-118007",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-455422",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0000823277-26-000044",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-135063",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010391",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-077617"
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-077617",
+"urn:tag:sec.gov,2008:accession-number=0001654954-26-010394"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5541,7 +5541,8 @@
 "Infilbray|11/18/2026",
 "Livsayis|11/18/2026",
 "Welgemda|11/23/2026",
-"Ekitna|11/24/2026"
+"Ekitna|11/24/2026",
+"Velexbru|12/3/2026"
 ],
 "reminded": [
 "PHAR|2026-10-24|1|leniolisib",
