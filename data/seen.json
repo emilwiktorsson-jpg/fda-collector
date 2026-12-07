@@ -1,6 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-050933",
 "urn:tag:sec.gov,2008:accession-number=0001575872-26-000775",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-117915",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-125039",
@@ -4999,7 +4998,8 @@
 "urn:tag:sec.gov,2008:accession-number=0002077096-26-000373",
 "urn:tag:sec.gov,2008:accession-number=0001079973-26-001590",
 "urn:tag:sec.gov,2008:accession-number=0000350894-26-000061",
-"urn:tag:sec.gov,2008:accession-number=0000950157-26-001321"
+"urn:tag:sec.gov,2008:accession-number=0000950157-26-001321",
+"urn:tag:sec.gov,2008:accession-number=0001654954-26-010406"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5482,7 +5482,8 @@
 "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
 "http://www.fda.gov/training-and-continuing-education/cderlearn",
 "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
-"http://www.fda.gov/vaccines-blood-biologics/complete-list-licensed-products-and-establishments"
+"http://www.fda.gov/vaccines-blood-biologics/complete-list-licensed-products-and-establishments",
+"http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-center-clinical-trial-innovation-c3ti"
 ],
 "novel": [
 "Hibsago|10/20/2026",
