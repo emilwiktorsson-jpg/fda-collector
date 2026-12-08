@@ -1,21 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001689548-26-000091",
-"urn:tag:sec.gov,2008:accession-number=0001477932-26-006885",
-"urn:tag:sec.gov,2008:accession-number=0001627282-26-000081",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051469",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051467",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051465",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-458676",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-119026",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-119023",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-119019",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-458663",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-073465",
-"urn:tag:sec.gov,2008:accession-number=0001856365-26-000118",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051454",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051453",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-119002",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-126300",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-119000",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-458641",
@@ -4999,7 +4983,23 @@
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055765",
 "urn:tag:sec.gov,2008:accession-number=0001279569-26-001129",
 "urn:tag:sec.gov,2008:accession-number=0001856525-26-000099",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-135410"
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-135410",
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-077808",
+"urn:tag:sec.gov,2008:accession-number=0001683168-26-009348",
+"urn:tag:sec.gov,2008:accession-number=0001193805-26-001583",
+"urn:tag:sec.gov,2008:accession-number=0000950157-26-001330",
+"urn:tag:sec.gov,2008:accession-number=0001828972-26-000186",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055771",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127455",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055769",
+"urn:tag:sec.gov,2008:accession-number=0001437749-26-039101",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-047293",
+"urn:tag:sec.gov,2008:accession-number=0001171843-26-007953",
+"urn:tag:sec.gov,2008:accession-number=0001178913-26-005578",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127456",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127458",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055770",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127457"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5490,7 +5490,8 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-04222026",
 "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/formal-meetings-under-pdufa-vii-and-best-practices-communication",
 "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
-"http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad"
+"http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
+"http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework"
 ],
 "novel": [
 "Hibsago|10/20/2026",
