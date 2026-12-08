@@ -1,17 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-036591",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-458527",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-458525",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-458522",
-"urn:tag:sec.gov,2008:accession-number=0001829126-26-012313",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-118964",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051417",
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-043444",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-126274",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-073432",
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-043442",
-"urn:tag:sec.gov,2008:accession-number=0001819493-26-000060",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-051503",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-051497",
 "urn:tag:sec.gov,2008:accession-number=0001837429-26-000023",
@@ -4999,7 +4987,19 @@
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055779",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-127475",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010423",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-055780"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055780",
+"urn:tag:sec.gov,2008:accession-number=0001331754-26-000240",
+"urn:tag:sec.gov,2008:accession-number=0000828944-26-000040",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-047302",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055783",
+"urn:tag:sec.gov,2008:accession-number=0001525769-26-000045",
+"urn:tag:sec.gov,2008:accession-number=0001527541-26-000485",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055784",
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-077832",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055788",
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-077833",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127484",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055791"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5491,7 +5491,17 @@
 "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/formal-meetings-under-pdufa-vii-and-best-practices-communication",
 "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
 "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-"http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework"
+"http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/california-trim-clinic-736487-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eternum-health-llc-dba-blue-haven-rx-736486-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/harbor-736498-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-llc-together-dtg-ii-plc-dba-beyondmd-736485-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/agelessrx-736478-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/levers-736500-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vital-step-llc-dba-vital-step-736521-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trimi-health-dba-trimi-736517-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/concierge-services-pc-dba-remedy-realm-736516-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless"
 ],
 "novel": [
 "Hibsago|10/20/2026",
