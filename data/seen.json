@@ -1,7 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0000947871-26-001013",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-126259",
 "urn:tag:sec.gov,2008:accession-number=0001185185-26-005326",
 "urn:tag:sec.gov,2008:accession-number=0001292814-26-005279",
 "urn:tag:sec.gov,2008:accession-number=0001171843-26-007398",
@@ -4999,7 +4997,9 @@
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-127540",
 "urn:tag:sec.gov,2008:accession-number=0001331451-26-000229",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010430",
-"urn:tag:sec.gov,2008:accession-number=0001654954-26-010431"
+"urn:tag:sec.gov,2008:accession-number=0001654954-26-010431",
+"urn:tag:sec.gov,2008:accession-number=0001753926-26-002353",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055820"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5520,7 +5520,11 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/goalmd-736495-11242026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fridays-736530-11242026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/siavoshi-inc-dba-drbrainrx-736490-11242026",
-"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026"
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026",
+"http://www.fda.gov/about-fda/cder-center-clinical-trial-innovation-c3ti/c3ti-compass-knowledge-repository",
+"http://www.fda.gov/about-fda/cder-center-clinical-trial-innovation-c3ti/facilitating-collaboration-across-cder",
+"http://www.fda.gov/drugs/drug-approvals-and-databases/bioresearch-monitoring-information-system-bmis",
+"http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax"
 ],
 "novel": [
 "Hibsago|10/20/2026",
