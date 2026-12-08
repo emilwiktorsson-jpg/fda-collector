@@ -1,9 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-005969",
-"urn:tag:sec.gov,2008:accession-number=0001292814-26-005304",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-073616",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051566",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-051565",
 "urn:tag:sec.gov,2008:accession-number=0001292814-26-005302",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-126585",
@@ -4999,7 +4995,11 @@
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-127740",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-491128",
 "urn:tag:sec.gov,2008:accession-number=0001654954-26-010445",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-055898"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055898",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055903",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127742",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-491138",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-135643"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5528,7 +5528,23 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioxtek-llc-715478-02112026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/germaphobix-720555-02102026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sperm-bank-inc-dba-fertility-center-california-694273-02092026",
-"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/indiana-lions-eye-bank-inc-dba-visionfirst-indiana-lions-eye-bank-680039-02092026"
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/indiana-lions-eye-bank-inc-dba-visionfirst-indiana-lions-eye-bank-680039-02092026",
+"http://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-vi-information-technology-goals-and-progress",
+"http://www.fda.gov/industry/fda-data-standards-advisory-board/study-data-standards-resources",
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-standards-catalog",
+"http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eurosirel-spa-690733-01262026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/walgreen-company-662158-12192025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/apitoria-pharma-private-limited-unit-1-618091-11132025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/konrad-rejdak-md-phd-671405-05012025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maypharm-718717-11032025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/korean-aesthetic-dba-korean-fillers-718842-11032025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estaderma-718714-11032025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dermacare-dba-filler-outlet-718715-11032025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cosmenic-718621-11032025",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natco-pharma-limited-672564-09252025"
 ],
 "novel": [
 "Hibsago|10/20/2026",
