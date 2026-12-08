@@ -1,12 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051503",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-051497",
-"urn:tag:sec.gov,2008:accession-number=0001837429-26-000023",
-"urn:tag:sec.gov,2008:accession-number=0001370416-26-000030",
-"urn:tag:sec.gov,2008:accession-number=0001171843-26-007405",
-"urn:tag:sec.gov,2008:accession-number=0001753926-26-002118",
-"urn:tag:sec.gov,2008:accession-number=0001131383-26-000022",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-119039",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-051470",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-458679",
@@ -4999,7 +4992,14 @@
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-055788",
 "urn:tag:sec.gov,2008:accession-number=0001628280-26-077833",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-127484",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-055791"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055791",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055792",
+"urn:tag:sec.gov,2008:accession-number=0001325878-26-000250",
+"urn:tag:sec.gov,2008:accession-number=0001279569-26-001133",
+"urn:tag:sec.gov,2008:accession-number=0001292814-26-005468",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-135436",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055794",
+"urn:tag:sec.gov,2008:accession-number=0000824142-26-000094"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5501,7 +5501,26 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vital-step-llc-dba-vital-step-736521-11242026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trimi-health-dba-trimi-736517-11242026",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/concierge-services-pc-dba-remedy-realm-736516-11242026",
-"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless"
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lan-luo-md-facc-742529-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/playtex-manufacturing-inc-738508-12012026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zyp-med-736524-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-ii-llc-dba-team-wellcore-736522-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/formblends-736494-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ellie-health-inc-dba-elliemd-736493-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/effecty-llc-dba-effecty-736492-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dope-doctors-llc-dba-dope-doctors-736496-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pomegranate-health-736509-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/plexusdx-736507-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/good-life-meds-736497-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/goalmd-736495-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fridays-736530-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/siavoshi-inc-dba-drbrainrx-736490-11242026",
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026"
 ],
 "novel": [
 "Hibsago|10/20/2026",
