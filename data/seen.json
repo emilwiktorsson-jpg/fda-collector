@@ -1,7 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-460887",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-460879",
 "urn:tag:sec.gov,2008:accession-number=0001628280-26-073897",
 "urn:tag:sec.gov,2008:accession-number=0001829126-26-012409",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-127163",
@@ -4999,7 +4997,9 @@
 "urn:tag:sec.gov,2008:accession-number=0001331463-26-000239",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-135797",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-135799",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-055956"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055956",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-127885",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055957"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5545,7 +5545,8 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dermacare-dba-filler-outlet-718715-11032025",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cosmenic-718621-11032025",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natco-pharma-limited-672564-09252025",
-"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025-0"
+"http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025-0",
+"http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules"
 ],
 "novel": [
 "Hibsago|10/20/2026",
