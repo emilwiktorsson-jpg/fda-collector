@@ -1,9 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-460843",
-"urn:tag:sec.gov,2008:accession-number=0001079973-26-001496",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-036917",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-036916",
 "urn:tag:sec.gov,2008:accession-number=0001437749-26-036914",
 "urn:tag:sec.gov,2008:accession-number=0001437749-26-036913",
 "urn:tag:sec.gov,2008:accession-number=0001437749-26-036911",
@@ -4999,7 +4995,11 @@
 "urn:tag:sec.gov,2008:accession-number=0002063345-26-000025",
 "urn:tag:sec.gov,2008:accession-number=0000350894-26-000065",
 "urn:tag:sec.gov,2008:accession-number=0001304280-26-000046",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-055971"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-055971",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-491772",
+"urn:tag:sec.gov,2008:accession-number=0000950157-26-001335",
+"urn:tag:sec.gov,2008:accession-number=0000863064-26-000047",
+"urn:tag:sec.gov,2008:accession-number=0001437749-26-039211"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5546,7 +5546,9 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cosmenic-718621-11032025",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natco-pharma-limited-672564-09252025",
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025-0",
-"http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules"
+"http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
+"http://www.fda.gov/drugs/news-events-human-drugs/2027-compounding-quality-center-excellence-annual-conference-03112027",
+"http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference"
 ],
 "novel": [
 "Hibsago|10/20/2026",
