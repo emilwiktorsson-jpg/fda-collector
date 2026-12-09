@@ -1,10 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-036914",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-036913",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-036911",
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-043782",
-"urn:tag:sec.gov,2008:accession-number=0000353184-26-000108",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-119809",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-127131",
 "urn:tag:sec.gov,2008:accession-number=0000353184-26-000107",
@@ -4999,7 +4994,12 @@
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-491772",
 "urn:tag:sec.gov,2008:accession-number=0000950157-26-001335",
 "urn:tag:sec.gov,2008:accession-number=0000863064-26-000047",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-039211"
+"urn:tag:sec.gov,2008:accession-number=0001437749-26-039211",
+"urn:tag:sec.gov,2008:accession-number=0001140361-26-047501",
+"urn:tag:sec.gov,2008:accession-number=0001331757-26-000219",
+"urn:tag:sec.gov,2008:accession-number=0001829126-26-013264",
+"urn:tag:sec.gov,2008:accession-number=0001364250-26-000060",
+"urn:tag:sec.gov,2008:accession-number=0001648416-26-000151"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5548,7 +5548,8 @@
 "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025-0",
 "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules",
 "http://www.fda.gov/drugs/news-events-human-drugs/2027-compounding-quality-center-excellence-annual-conference-03112027",
-"http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference"
+"http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
+"http://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems"
 ],
 "novel": [
 "Hibsago|10/20/2026",
