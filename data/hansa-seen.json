@@ -2,10 +2,10 @@
 "alive": "2026-12-10",
 "fails": {
 "Cision en": 0,
-"Cision sv": 0,
-"Google Nyheter %22Hansa+Biopharma%22 SE": 0,
+"Cision sv": 1,
+"Google Nyheter %22Hansa+Biopharma%22 SE": 1,
 "Google Nyheter %22Hansa+Biopharma%22 US": 0,
-"Google Nyheter Simtra+(Halle+OR+FDA) US": 1,
+"Google Nyheter Simtra+(Halle+OR+FDA) US": 0,
 "Google Nyheter imlifidase US": 0,
 "hansabiopharma.com": 0
 },
