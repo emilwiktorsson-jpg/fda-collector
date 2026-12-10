@@ -1,9 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-044204",
-"urn:tag:sec.gov,2008:accession-number=0000950103-26-017562",
-"urn:tag:sec.gov,2008:accession-number=0000950103-26-017561",
-"urn:tag:sec.gov,2008:accession-number=0001554855-26-002395",
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-128319",
 "urn:tag:sec.gov,2008:accession-number=0001554855-26-002394",
 "urn:tag:sec.gov,2008:accession-number=0000950103-26-017560",
@@ -4999,7 +4995,11 @@
 "urn:tag:sec.gov,2008:accession-number=0000766421-26-000052",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-056155",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-128315",
-"urn:tag:sec.gov,2008:accession-number=0001437749-26-039335"
+"urn:tag:sec.gov,2008:accession-number=0001437749-26-039335",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-493064",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-493068",
+"urn:tag:sec.gov,2008:accession-number=0001605484-26-000107",
+"urn:tag:sec.gov,2008:accession-number=0001316944-26-000201"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5555,7 +5555,10 @@
 "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/data-standards-program-strategic-plan-and-board",
 "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
 "http://www.fda.gov/drugs/generic-drugs/science-research-generic-drugs",
-"http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
+"http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+"http://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-progesterone-vaginal-gel",
+"http://www.fda.gov/drugs/generic-drugs/generic-drug-research-related-guidances-reports",
+"http://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs"
 ],
 "novel": [
 "Hibsago|10/20/2026",
