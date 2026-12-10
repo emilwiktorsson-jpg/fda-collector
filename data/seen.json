@@ -1,10 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001777917-26-000012",
-"urn:tag:sec.gov,2008:accession-number=0001848731-26-000042",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-052517",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-128510",
-"urn:tag:sec.gov,2008:accession-number=0001477932-26-007059",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-120789",
 "urn:tag:sec.gov,2008:accession-number=0001171843-26-007484",
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-052501",
@@ -4999,7 +4994,12 @@
 "urn:tag:sec.gov,2008:accession-number=0001035092-26-000069",
 "urn:tag:sec.gov,2008:accession-number=0001325878-26-000253",
 "urn:tag:sec.gov,2008:accession-number=0001331757-26-000221",
-"urn:tag:sec.gov,2008:accession-number=0001331754-26-000242"
+"urn:tag:sec.gov,2008:accession-number=0001331754-26-000242",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-128213",
+"urn:tag:sec.gov,2008:accession-number=0001331451-26-000232",
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-078307",
+"urn:tag:sec.gov,2008:accession-number=0001331465-26-000224",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-128225"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5551,7 +5551,9 @@
 "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
 "http://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems",
 "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-quantitative-medicine-center-excellence-qm-coe",
-"http://www.fda.gov/about-fda/cder-quantitative-medicine-center-excellence-qm-coe/about-quantitative-medicine-center-excellence-qm-coe"
+"http://www.fda.gov/about-fda/cder-quantitative-medicine-center-excellence-qm-coe/about-quantitative-medicine-center-excellence-qm-coe",
+"http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/data-standards-program-strategic-plan-and-board",
+"http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program"
 ],
 "novel": [
 "Hibsago|10/20/2026",
