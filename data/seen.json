@@ -1,7 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001140361-26-044205",
-"urn:tag:sec.gov,2008:accession-number=0001848731-26-000040",
 "urn:tag:sec.gov,2008:accession-number=0001140361-26-044204",
 "urn:tag:sec.gov,2008:accession-number=0000950103-26-017562",
 "urn:tag:sec.gov,2008:accession-number=0000950103-26-017561",
@@ -4999,7 +4997,9 @@
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-492970",
 "urn:tag:sec.gov,2008:accession-number=0001331463-26-000241",
 "urn:tag:sec.gov,2008:accession-number=0000766421-26-000052",
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-056155"
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056155",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-128315",
+"urn:tag:sec.gov,2008:accession-number=0001437749-26-039335"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5554,7 +5554,8 @@
 "http://www.fda.gov/about-fda/cder-quantitative-medicine-center-excellence-qm-coe/about-quantitative-medicine-center-excellence-qm-coe",
 "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/data-standards-program-strategic-plan-and-board",
 "http://www.fda.gov/drugs/electronic-regulatory-submission-and-review/cder-data-standards-program",
-"http://www.fda.gov/drugs/generic-drugs/science-research-generic-drugs"
+"http://www.fda.gov/drugs/generic-drugs/science-research-generic-drugs",
+"http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
 ],
 "novel": [
 "Hibsago|10/20/2026",
