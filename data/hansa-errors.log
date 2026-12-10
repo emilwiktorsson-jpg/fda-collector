@@ -75,3 +75,7 @@
 2026-12-10T01:57:42+00:00 Google Nyheter imlifidase US: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=imlifidase+when:1d&hl=en-US&gl=US&ceid=US:en
 2026-12-10T04:14:56+00:00 Cision en: HTTPSConnectionPool(host='news.cision.com', port=443): Read timed out. (read timeout=20)
 2026-12-10T04:17:02+00:00 Google Nyheter %22Hansa+Biopharma%22 SE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hansa+Biopharma%22+when:1d&hl=sv&gl=SE&ceid=SE:sv
+2026-12-10T05:41:01+00:00 Google Nyheter %22Hansa+Biopharma%22 SE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hansa+Biopharma%22+when:1d&hl=sv&gl=SE&ceid=SE:sv
+2026-12-10T05:41:01+00:00 Google Nyheter %22Hansa+Biopharma%22 US: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hansa+Biopharma%22+when:1d&hl=en-US&gl=US&ceid=US:en
+2026-12-10T05:41:01+00:00 Google Nyheter imlifidase US: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=imlifidase+when:1d&hl=en-US&gl=US&ceid=US:en
+2026-12-10T05:41:02+00:00 Google Nyheter Simtra+(Halle+OR+FDA) US: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Simtra+(Halle+OR+FDA)+when:1d&hl=en-US&gl=US&ceid=US:en
