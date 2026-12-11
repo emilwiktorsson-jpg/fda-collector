@@ -1,13 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001493152-26-052909",
-"urn:tag:sec.gov,2008:accession-number=0001654954-26-009953",
-"urn:tag:sec.gov,2008:accession-number=0001654954-26-009969",
-"urn:tag:sec.gov,2008:accession-number=0001104659-26-129580",
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-006177",
-"urn:tag:sec.gov,2008:accession-number=0001062993-26-006175",
-"urn:tag:sec.gov,2008:accession-number=0000909037-26-000042",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-121694",
 "urn:tag:sec.gov,2008:accession-number=0001174947-26-000995",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-466568",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-121686",
@@ -4999,7 +4991,15 @@
 "urn:tag:sec.gov,2008:accession-number=0001493152-26-056471",
 "urn:tag:sec.gov,2008:accession-number=0001437749-26-039538",
 "urn:tag:sec.gov,2008:accession-number=0001437749-26-039537",
-"urn:tag:sec.gov,2008:accession-number=0001628280-26-078686"
+"urn:tag:sec.gov,2008:accession-number=0001628280-26-078686",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056480",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056475",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-129010",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056487",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056486",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-129013",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056491",
+"urn:tag:sec.gov,2008:accession-number=0001493152-26-056490"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5563,7 +5563,8 @@
 "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/communications-firms-health-care-providers-regarding-scientific-information-unapproved-uses",
 "http://www.fda.gov/drugs/news-events-human-drugs/navigating-fda-bayesian-draft-guidance-design-analysis-and-review-considerations-10142026",
 "http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus",
-"http://www.fda.gov/drugs/news-events-human-drugs/fda-expands-approvals-two-treatments-used-together-adolescents-late-onset-pompe-disease"
+"http://www.fda.gov/drugs/news-events-human-drugs/fda-expands-approvals-two-treatments-used-together-adolescents-late-onset-pompe-disease",
+"http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
 ],
 "novel": [
 "Hibsago|10/20/2026",
@@ -5623,7 +5624,8 @@
 "Livsayis|11/18/2026",
 "Welgemda|11/23/2026",
 "Ekitna|11/24/2026",
-"Velexbru|12/3/2026"
+"Velexbru|12/3/2026",
+"Kindosys|12/11/2026"
 ],
 "reminded": [
 "PHAR|2026-10-24|1|leniolisib",
