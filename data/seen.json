@@ -1,8 +1,5 @@
 {
 "sec": [
-"urn:tag:sec.gov,2008:accession-number=0001874178-26-000073",
-"urn:tag:sec.gov,2008:accession-number=0000878927-26-000035",
-"urn:tag:sec.gov,2008:accession-number=0001193125-26-465677",
 "urn:tag:sec.gov,2008:accession-number=0001210708-26-000113",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-465668",
 "urn:tag:sec.gov,2008:accession-number=0001193125-26-465667",
@@ -4999,7 +4996,10 @@
 "urn:tag:sec.gov,2008:accession-number=0001104659-26-136456",
 "urn:tag:sec.gov,2008:accession-number=0001001807-26-000080",
 "urn:tag:sec.gov,2008:accession-number=0001213900-26-128714",
-"urn:tag:sec.gov,2008:accession-number=0001213900-26-128723"
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-128723",
+"urn:tag:sec.gov,2008:accession-number=0001193125-26-494044",
+"urn:tag:sec.gov,2008:accession-number=0001213900-26-128740",
+"urn:tag:sec.gov,2008:accession-number=0001104659-26-136472"
 ],
 "fda_press": [
 "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
@@ -5560,7 +5560,8 @@
 "http://www.fda.gov/drugs/generic-drugs/generic-drug-research-related-guidances-reports",
 "http://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs",
 "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
-"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/communications-firms-health-care-providers-regarding-scientific-information-unapproved-uses"
+"http://www.fda.gov/regulatory-information/search-fda-guidance-documents/communications-firms-health-care-providers-regarding-scientific-information-unapproved-uses",
+"http://www.fda.gov/drugs/news-events-human-drugs/navigating-fda-bayesian-draft-guidance-design-analysis-and-review-considerations-10142026"
 ],
 "novel": [
 "Hibsago|10/20/2026",
