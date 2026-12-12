@@ -131,3 +131,4 @@
 2026-12-12T12:31:00+00:00 Google Nyheter %22Hansa+Biopharma%22 SE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hansa+Biopharma%22+when:1d&hl=sv&gl=SE&ceid=SE:sv
 2026-12-12T12:41:20+00:00 Google Nyheter %22Hansa+Biopharma%22 SE: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hansa+Biopharma%22+when:1d&hl=sv&gl=SE&ceid=SE:sv
 2026-12-12T13:01:52+00:00 Google Nyheter %22Hansa+Biopharma%22 US: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hansa+Biopharma%22+when:1d&hl=en-US&gl=US&ceid=US:en
+2026-12-12T13:12:11+00:00 Google Nyheter imlifidase US: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=imlifidase+when:1d&hl=en-US&gl=US&ceid=US:en
